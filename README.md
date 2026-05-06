@@ -1,2 +1,2 @@
 # MyCV
-Personal CV Webpage
+Personal CV Webpage to introduce me to the world
